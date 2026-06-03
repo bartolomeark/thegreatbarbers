@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Segoe UI', system-ui, sans-serif;
+  --color-gold: #c9a227;
+  --color-gold-light: #e8c547;
+  --color-ink: #0f0f0f;
+  --color-ink-soft: #1a1a1a;
+  --color-cream: #f5f0e6;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-display);
+  background: var(--color-ink);
+  color: var(--color-cream);
+}
+
+#root {
+  min-height: 100vh;
+}
